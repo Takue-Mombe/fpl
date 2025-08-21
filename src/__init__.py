@@ -1,0 +1,3 @@
+"""
+FPL Manager Assistant package.
+"""
